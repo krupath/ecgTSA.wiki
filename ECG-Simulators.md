@@ -41,7 +41,6 @@ https://physionet.org/content/ecgwavegen/1.0.0/
 MATLAB 
 
 
-
 ### 3. CVSim
 
 **Description** 
@@ -66,10 +65,16 @@ https://github.com/MIT-LCP/cvsim
 
 
 
-### 4. SimGANs : Simulator-Based Generative Adversarial Networks 
+### 4. SimGANs : 
 
 **Description** 
+SimGANs is a Simulator-Based Generative Adversarial Networks for ECG Synthesis to improve deep ECG classification, enriched with additional knowledge from ECGSYN. 
 
+**References** 
+Golany, T., Radinsky, K., & Freedman, D. (2020, November). SimGANs: Simulator-Based Generative Adversarial Networks for ECG Synthesis to Improve Deep ECG Classification. In International Conference on Machine Learning (pp. 3597-3606). PMLR.
+
+**Link**
+https://arxiv.org/pdf/2006.15353v1.pdf
 
 ### 5. FECGSYN Toolbox 
 
@@ -79,10 +84,10 @@ The FECGSYN toolbox is a reference open-source platform for non-invasive foetal 
 **References** 
 Behar J., Andreotti F., Zaunseder S., Li Q., Oster J. and Clifford G D., An ECG model for simulating maternal-foetal activity mixtures on abdominal ECG recordings. Physiol Meas 35, pp.1537-50, 2014.
 
-and/or
 Andreotti F., Behar J., Zaunseder S.,Oster J. and Clifford G D., An Open-Source Framework for Stress-Testing Non-Invasive Foetal ECG Extraction Algorithms. Physiol Meas 5, pp. 627-648, 2016.
 
 **Link** 
+http://www.fecgsyn.com/
 
 **Implementation** 
 MATLAB,Octave 
