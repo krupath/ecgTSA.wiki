@@ -65,7 +65,7 @@ https://github.com/MIT-LCP/cvsim
 
 
 
-### 4. SimGANs : 
+### 4. SimGANs
 
 **Description** 
 SimGANs is a Simulator-Based Generative Adversarial Networks for ECG Synthesis to improve deep ECG classification, enriched with additional knowledge from ECGSYN. 
